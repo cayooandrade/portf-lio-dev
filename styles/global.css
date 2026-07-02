@@ -30,3 +30,8 @@
     --text-md: 400 16px/140% var(--font-tertiary);
     --text-sm: 400 14px/140% var(--font-tertiary);
 }
+
+header {
+    font: var(--title-lg);
+    color: var(--red);
+}
