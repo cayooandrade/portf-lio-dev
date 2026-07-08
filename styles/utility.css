@@ -5,3 +5,17 @@
 .grid-flow-col {
     grid-auto-flow: column;
 }
+
+.grid-cols-2 {
+    grid-template-columns: repeat(2, 1fr)
+}
+
+.title-sm {
+    font: var(--title-sm);
+    color: var(--gray-100);
+}
+
+.text-sm {
+    font: var(--text-sm);
+    color: var(--gray-200);
+}

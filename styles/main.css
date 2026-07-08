@@ -1,0 +1,29 @@
+.main {
+    padding-top: 56px;
+}
+
+.card {
+    background-color: var(--gray-400);
+    margin: 24px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: left;
+    border-radius: 12px;
+}
+
+main img {
+    border-radius: 8px;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 306 / 156;
+    object-fit: cover;
+}
+
+figcaption {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
