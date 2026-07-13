@@ -19,3 +19,20 @@
     font: var(--text-sm);
     color: var(--gray-200);
 }
+
+.contact .subtitle {
+    font: var(--subtitle);
+    color: var(--purple);
+    padding-bottom: 8px;
+}
+
+.title-md {
+    font: var(--title-md);
+    color: var(--gray-100);
+    padding-bottom: 8px;
+}
+
+.text-md {
+    font: var(--text-md);
+    color: var(--gray-200);
+}

@@ -34,3 +34,9 @@
     display: block;
     margin: 87px auto 0;
 }
+
+.header-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 200px;
+}
