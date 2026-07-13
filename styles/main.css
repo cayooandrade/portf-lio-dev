@@ -44,6 +44,21 @@ figcaption {
     height: 155px
 }
 
+@media (max-width: 768px) {
+    .main-projects {
+        width: 100%;
+    }
+
+    .card {
+        margin: 16px 0;
+    }
+
+    #featured {
+        width: min(100%, 280px);
+        margin: 24px 0;
+    }
+}
+
 .card-services {
     display: flex;
     flex-direction: column;
